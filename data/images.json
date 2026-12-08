@@ -1,0 +1,60 @@
+{
+  "hero": [
+    "assets/img/hx-d.png",
+    "assets/img/hx-b.png",
+    "assets/img/hx-f.png",
+    "assets/img/hx-a.png",
+    "assets/img/hx-e.png",
+    "assets/img/hx-c.png"
+  ],
+  "categories": [
+    "assets/img/cat-fire-alarm.png",
+    "assets/img/cat-network.png",
+    "assets/img/cat-security.png",
+    "assets/img/cat-solar.png"
+  ],
+  "certs": [
+    {
+      "src": "assets/img/certs/cert-ce-fire-alarm.jpg",
+      "thumb": "assets/img/certs/cert-ce-fire-alarm-thumb.jpg",
+      "title": "CE — Fire Alarm Cable"
+    },
+    {
+      "src": "assets/img/certs/cert-ce-emc-1.jpg",
+      "thumb": "assets/img/certs/cert-ce-emc-1-thumb.jpg",
+      "title": "CE EMC — Annex 1"
+    },
+    {
+      "src": "assets/img/certs/cert-ce-emc-2.jpg",
+      "thumb": "assets/img/certs/cert-ce-emc-2-thumb.jpg",
+      "title": "CE EMC — Annex 2"
+    },
+    {
+      "src": "assets/img/certs/cert-tuv-pv.jpg",
+      "thumb": "assets/img/certs/cert-tuv-pv-thumb.jpg",
+      "title": "TÜV — PV Cable"
+    },
+    {
+      "src": "assets/img/certs/cert-iso9001-2025-en.jpg",
+      "thumb": "assets/img/certs/cert-iso9001-2025-en-thumb.jpg",
+      "title": "ISO 9001 — 2025 (EN)"
+    },
+    {
+      "src": "assets/img/certs/cert-iso9001-2025-cn.jpg",
+      "thumb": "assets/img/certs/cert-iso9001-2025-cn-thumb.jpg",
+      "title": "ISO 9001 — 2025 (CN)"
+    },
+    {
+      "src": "assets/img/certs/cert-iso9001-2024.jpg",
+      "thumb": "assets/img/certs/cert-iso9001-2024-thumb.jpg",
+      "title": "ISO 9001 — 2024"
+    },
+    {
+      "src": "assets/img/certs/cert-iso9001-old.jpg",
+      "thumb": "assets/img/certs/cert-iso9001-old-thumb.jpg",
+      "title": "ISO 9001 — Previous Edition"
+    }
+  ],
+  "aboutImage": "assets/img/about-factory.png",
+  "video": "assets/video/factory-tour.mp4"
+}
